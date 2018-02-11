@@ -20,7 +20,26 @@ Synchronized your local wallet.
 * Transfer 30.000 MMB to the address created on previous step and, and wait for 20 confirmations
 * ./mambocoind masternode outputs
 * Stop the wallet with ./mambocoind stop
-* Edit the config with nano ~/.MamboCoin/MamboCoin.conf and add your parameters like this example
+* Edit the config with nano ~/.MamboCoin/MamboCoin.conf and add your parameters like this: 
+
+`rpcuser=user`
+
+`rpcpassword=password`
+
+`staking=0`
+
+`daemon=1`
+
+`gen=0`
+
+`masternode=1`
+
+`masternodeprivkey=YOUR_KEY`
+
+`externalip=YOUR_EXTERNAL_IP:PORT`
+
+
+
 * Open the port on your router/firewall
 * Start the wallet with ./mambocoind
 * Start the masternode with ./mambocoind masternode start
