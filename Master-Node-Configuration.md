@@ -65,7 +65,7 @@ Synchronized your local wallet.
 * Get a VPS from a provider like DigitalOcean, Vultur, Amazon AWS, etc.
 * Recommended VPS size at least 1gb RAM
 * It must be Ubuntu 16.04 (Xenial)
-* Log into your VPS and install the Mambo daemon following this guide
+* Log into your VPS and install the Mambo daemon following [this guide](https://github.com/MamboCoin/MamboCoin/wiki/Build-Linux-Daemon)
 * Wait for Synchronize it
 * Stop the wallet with ./mambocoind stop
 * Edit the config with nano ~/.MamboCoin/MamboCoin.conf and the same config than your local wallet
