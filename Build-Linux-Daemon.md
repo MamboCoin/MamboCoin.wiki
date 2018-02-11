@@ -7,12 +7,12 @@ sudo apt-get update
 
 sudo apt-get install git build-essential libboost1.58-all-dev libssl-dev libdb5.3++-dev libminiupnpc-dev
 
-git clone https://github.com/MoneyBagCoin/MoneyBagCoin
+git clone https://github.com/MamboCoin/MamboCoin
 
-cd MoneyBagCoin/src/
+cd MamboCoin/src/
 
 make -f makefile.unix
 
-now run it with ./moneybagcoind
+now run it with ./mambocoin
 
-to edit the config run nano ~/.MoneyBagCoin/MoneyBagCoin.conf
+to edit the config run nano ~/.MamboCoin/MamboCoin.conf
