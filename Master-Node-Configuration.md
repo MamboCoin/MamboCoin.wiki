@@ -12,7 +12,8 @@ Synchronized your local wallet.
 * Mac: ~/Library/Application Support/MamboCoin
 * Linux: ~/.MamboCoin
 * Replace the rpcuser, rpcpass and port field.
-* Restart the wallet and press button Start your MamboNode
+* Restart the wallet, unlock it, and press button Start your MamboNode
+
 # Linux daemon
 * Install it , sync and follow this commands
 * ./mambocoind masternode genkey (Copy the response)
@@ -44,6 +45,7 @@ Synchronized your local wallet.
 * Start the wallet with ./mambocoind
 * Start the masternode with ./mambocoind masternode start
 * Check if you are on the masternode list ./mambocoind masternode list pubkey
+
 # Cold/Hot Wallet Setup
 ## QT Wallet Setup
 * Synchronized your local wallet.
@@ -60,6 +62,7 @@ Synchronized your local wallet.
 * Replace the rpcuser, rpcpass and port field.
 * Open the port on your router/firewall
 * Restart the wallet
+* Unlock the wallet
 * Press button Start to start your Mambo MasterNode
 * ## VPS Setup
 * Get a VPS from a provider like DigitalOcean, Vultur, Amazon AWS, etc.
